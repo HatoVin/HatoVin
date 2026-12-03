@@ -1,7 +1,9 @@
 <!-- ======================= HEADER ======================= -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1b4d,50:3b6fd4,100:ffffff&height=220&section=header&text=Kaitō%20Dhavin&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=The%20Phantom%20Thief%20of%20Code%20🎩&descSize=20&descAlignY=60&animation=fadeIn" />
+  <img src="assets/banner.png" alt="Banner" width="100%" />
 </p>
+
+<h1 align="center">Kaitō Dhavin · HatoVin</h1>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=5FA8FF&center=true&vCenter=true&width=600&lines=It's+showtime!+🎩✨;Mechatronics+%26+AI+Student;Stealing+bugs%2C+leaving+clean+code;Poker+face+on%2C+debugging+on" alt="Typing SVG" />
@@ -22,6 +24,10 @@
 Halo, aku **Dhavin** (a.k.a. **HatoVin**).
 Mahasiswa **Mekatronika & Kecerdasan Buatan** di **UPI Kampus Purwakarta**.
 Suka bikin robot jalan, mesin belajar, dan hal-hal yang kelihatan seperti sulap padahal cuma kerja keras di balik layar. 🕊️
+
+<p align="center">
+  <img src="assets/glider.png" alt="Phantom thief gliding over the city" width="85%" />
+</p>
 
 ---
 
