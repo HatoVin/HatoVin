@@ -29,7 +29,7 @@
 
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/calling-card-dark.png" />
+    <source media="(prefers-color-scheme: dark)" srcset="assets/calling-card-light.png" />
     <img src="assets/calling-card-light.png" alt="Phantom thief signature" width="80" />
   </picture>
   <br />
