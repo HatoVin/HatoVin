@@ -33,10 +33,10 @@
     <img src="assets/calling-card-light.png" alt="Phantom thief signature" width="80" />
   </picture>
   <br />
-  <sub><i>— Kaitō Dhavin 🌕</i></sub>
+  <sub><i>— Kaitō Hato 🌕</i></sub>
 </p>
 
-Hi! I'm **Dhavin**, a **Mechatronics and Artificial Intelligence** student at **Universitas Pendidikan Indonesia (UPI), Purwakarta Campus**.
+Hi! I'm **Dhavin Radithya Dhuha**, a **Mechatronics and Artificial Intelligence** student at **Universitas Pendidikan Indonesia (UPI), Purwakarta Campus**.
 These are my stages:
 
 - 👁️ **Computer Vision**: teaching machines to see (and sometimes misread)
