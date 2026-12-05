@@ -12,7 +12,18 @@ jobs:
   stats:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Check STATS_TOKEN secret
+        env:
+          STATS_TOKEN: ${{ secrets.STATS_TOKEN }}
+        run: |
+          if [ -z "$STATS_TOKEN" ]; then
+            echo "::error::Secret STATS_TOKEN tidak ditemukan. Cek nama secret di Settings > Secrets and variables > Actions."
+            exit 1
+          fi
+          echo "STATS_TOKEN ditemukan."
 
       - name: Stats card
         uses: readme-tools/github-readme-stats-action@v1
@@ -35,5 +46,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add profile/*.svg
-          git commit -m "Update stats cards" || exit 0
+          git commit -m "Update stats cards" || echo "Tidak ada perubahan."
           git push
