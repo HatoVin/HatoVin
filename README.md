@@ -26,7 +26,15 @@
 <img src="assets/glider.png" alt="A phantom thief flying a hang glider over the city" width="340" align="right" />
 
 > *"Tonight, when the full moon rises, I shall take something precious: **the bugs in your code.**"*
-> — Kaitō Dhavin 🌕
+
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/calling-card-dark.png" />
+    <img src="assets/calling-card-light.png" alt="Phantom thief signature" width="80" />
+  </picture>
+  <br />
+  <sub><i>— Kaitō Dhavin 🌕</i></sub>
+</p>
 
 Hi! I'm **Dhavin**, a **Mechatronics and Artificial Intelligence** student at **Universitas Pendidikan Indonesia (UPI), Purwakarta Campus**.
 These are my stages:
@@ -36,7 +44,6 @@ These are my stages:
 - 🤖 **Robotics**: line followers that (hopefully) stay on track
 - 📡 **IoT**: tiny sensors, big data
 - 🎮 **Game Jams**: 48 hours, one idea, way too much coffee
-
 <details>
 <summary><b>📜 Rules of a Phantom Thief</b> (click to reveal)</summary>
 
