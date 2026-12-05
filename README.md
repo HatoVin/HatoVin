@@ -1,11 +1,9 @@
 <p align="center">
-  <img src="assets/banner.png" alt="A white-suited phantom thief under the full moon" width="100%" />
+  <img src="assets/banner.gif" alt="Animated night banner" width="100%" />
 </p>
 
-<h1 align="center">Kaitō Dhavin · HatoVin</h1>
-
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1b4d,50:1f3a8a,100:3b6fd4&height=110&section=header&text=Phantom%20Thief%20of%20Pixels%20and%20Circuits&fontSize=22&fontColor=ffffff&fontAlignY=40&animation=twinkling" width="100%" alt="Phantom Thief of Pixels and Circuits" />
+  <img src="assets/header.svg" alt="Kaitō Dhavin, Phantom Thief of Pixels and Circuits" width="100%" />
 </p>
 
 <p align="center">
@@ -16,6 +14,8 @@
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=HatoVin&label=Audience&color=3b6fd4&style=flat-square" alt="Visitor counter" />
+  <img src="https://img.shields.io/github/followers/HatoVin?label=Followers&style=flat-square&color=3b6fd4&labelColor=0b1b4d&logo=github" alt="Followers" />
+  <img src="https://img.shields.io/github/stars/HatoVin?label=Stars&style=flat-square&color=3b6fd4&labelColor=0b1b4d" alt="Stars" />
   <img src="https://img.shields.io/badge/Status-On%20a%20Heist-0b1b4d?style=flat-square&labelColor=3b6fd4" alt="Status" />
 </p>
 
