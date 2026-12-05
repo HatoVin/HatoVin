@@ -20,7 +20,7 @@ jobs:
           card: stats
           options: username=${{ github.repository_owner }}&show_icons=true&custom_title=Heist%20Records&bg_color=0b1020&title_color=ffffff&icon_color=5fa8ff&text_color=c9d6ff&border_color=1f3a8a&border_radius=10
           path: profile/stats.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
+          token: ${{ secrets.STATS_TOKEN }}
 
       - name: Top languages card
         uses: readme-tools/github-readme-stats-action@v1
@@ -28,7 +28,7 @@ jobs:
           card: top-langs
           options: username=${{ github.repository_owner }}&layout=compact&langs_count=6&custom_title=Spell%20Languages&bg_color=0b1020&title_color=ffffff&text_color=c9d6ff&border_color=1f3a8a&border_radius=10
           path: profile/top-langs.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
+          token: ${{ secrets.STATS_TOKEN }}
 
       - name: Commit cards
         run: |
