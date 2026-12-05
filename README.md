@@ -86,19 +86,13 @@ These are my stages:
 ## 📊 Heist Records
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=HatoVin&show_icons=true&count_private=true&include_all_commits=true&custom_title=Heist%20Records&bg_color=0b1020&title_color=ffffff&icon_color=5fa8ff&text_color=c9d6ff&border_color=1f3a8a&border_radius=10" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HatoVin&layout=compact&langs_count=6&custom_title=Spell%20Languages&bg_color=0b1020&title_color=ffffff&text_color=c9d6ff&border_color=1f3a8a&border_radius=10" alt="Top languages" />
+  <img height="170" src="profile/stats.svg" alt="GitHub stats" />
+  <img height="170" src="profile/top-langs.svg" alt="Top languages" />
 </p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=HatoVin&background=0B1020&border=1F3A8A&stroke=1F3A8A&ring=5FA8FF&fire=5FA8FF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=5FA8FF&sideLabels=C9D6FF&dates=8AA4D6&border_radius=10" alt="GitHub streak" />
 </p>
-
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=HatoVin&custom_title=Tonight%27s%20Trail&bg_color=0b1020&color=c9d6ff&title_color=ffffff&line=5fa8ff&point=ffffff&area=true&area_color=3b6fd4&hide_border=true&radius=10" alt="Activity graph" />
-</p>
-
-<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HatoVin/HatoVin/output/snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/HatoVin/HatoVin/output/snake-light.svg" />
